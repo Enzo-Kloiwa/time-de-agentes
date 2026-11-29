@@ -1,0 +1,20 @@
+# Memória pessoal e backups: NUNCA no repositório
+cofre/
+backup/
+instalar-log*.txt
+*.log
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Claude Code local
+.claude/settings.local.json
+
+# Dependências e sistema
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
